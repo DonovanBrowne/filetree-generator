@@ -15,14 +15,17 @@ A PowerShell script to generate beautiful file tree visualizations from any dire
 
 ### Quick Install (Recommended)
 
-**Option 1: Run the installer**
+Run this command in PowerShell to download and install automatically:
+
 ```powershell
-.\install.ps1
+iex (irm https://raw.githubusercontent.com/DonovanBrowne/filetree-generator/main/web-install.ps1)
 ```
 
-**Option 2: Manual installation**
+### Manual Installation
 
-1. Clone or download this repository to a permanent location
+If you prefer to download the files yourself:
+
+1. **Clone or download** this repository to a permanent location on your computer.
 
 2. Open your PowerShell profile:
    ```powershell
